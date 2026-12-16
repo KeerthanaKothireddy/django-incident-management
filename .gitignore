@@ -1,0 +1,24 @@
+#virtual env
+djangoenv/
+
+#Environment variables/secrets
+.env
+.env.*
+
+#python
+__pycache__/
+*.py[cod]
+
+#local db
+db.sqlite3
+
+#collected static files(generated during deployment)
+staticfiles/
+
+#logs
+.logs
+
+#IDE / OS
+.vscode/
+.idea/
+.DS_store
