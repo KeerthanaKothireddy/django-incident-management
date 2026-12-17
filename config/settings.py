@@ -27,7 +27,7 @@ SECRET_KEY = config("DJANGO_SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["*"]
+ALLOWED_HOSTS = config("DJANGO_ALLOWED_HOSTS",default="localhost,127.0.0.1",cast=Csv())
 
 
 # Application definition
