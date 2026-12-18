@@ -11,3 +11,4 @@ python-decouple==3.8
 sqlparse==0.6.1
 tzdata==2026.6
 whitenoise
+gunicorn
